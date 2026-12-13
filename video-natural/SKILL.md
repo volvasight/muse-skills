@@ -20,6 +20,7 @@ Video terasa "AI banget" biasanya karena tiga hal: naskah terlalu rapi, suara da
 
 ## 2. Suara: hidup, nggak datar
 
+- Pakai skill bawaan Muse **spoken-audio** untuk voiceover-nya. Itu skill resmi yang sudah terpasang di tiap agen, nggak perlu install apa-apa. Suaranya mendukung Bahasa Indonesia dan bisa dipilih karakternya; kecepatannya juga bisa diatur. Pilih satu suara yang cocok dengan karakter, lalu pakai suara yang sama terus di semua video.
 - Tempo jangan rata. Bagian seru agak cepat, poin penting agak pelan.
 - Kasih jeda napas sebelum poin penting, dan jeda pendek antar kalimat. Jangan nyambung terus kayak robot.
 - Tekankan cuma 1–2 kata per kalimat, bukan semua kata. Kata yang ditekankan = kata kuncinya.
